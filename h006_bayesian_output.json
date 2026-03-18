@@ -1,0 +1,1311 @@
+{
+  "simulation_date": "2026-03-15T17:12:55.925975",
+  "untreated": {
+    "scenario": "H006 cascade untreated",
+    "timeline": [
+      {
+        "month": 0,
+        "fold": 0.752,
+        "hopf": 0.15,
+        "transcritical": 0.098,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 1,
+        "fold": 0.752,
+        "hopf": 0.15,
+        "transcritical": 0.098,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 2,
+        "fold": 0.752,
+        "hopf": 0.15,
+        "transcritical": 0.098,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 3,
+        "fold": 0.882,
+        "hopf": 0.077,
+        "transcritical": 0.041,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 4,
+        "fold": 0.882,
+        "hopf": 0.077,
+        "transcritical": 0.041,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 5,
+        "fold": 0.882,
+        "hopf": 0.077,
+        "transcritical": 0.041,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 6,
+        "fold": 0.986,
+        "hopf": 0.01,
+        "transcritical": 0.004,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 7,
+        "fold": 0.986,
+        "hopf": 0.01,
+        "transcritical": 0.004,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 8,
+        "fold": 0.986,
+        "hopf": 0.01,
+        "transcritical": 0.004,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 9,
+        "fold": 0.996,
+        "hopf": 0.003,
+        "transcritical": 0.001,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 10,
+        "fold": 0.996,
+        "hopf": 0.003,
+        "transcritical": 0.001,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 11,
+        "fold": 0.996,
+        "hopf": 0.003,
+        "transcritical": 0.001,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 12,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 13,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 14,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 15,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 16,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 17,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 18,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 19,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 20,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 21,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 22,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 23,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 24,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 25,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 26,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 27,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 28,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 29,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 30,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 31,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 32,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 33,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 34,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 35,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 36,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 37,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 38,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 39,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 40,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 41,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 42,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 43,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 44,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 45,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 46,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 47,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 48,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 49,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 50,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 51,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 52,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 53,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 54,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 55,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 56,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 57,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 58,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 59,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 60,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      }
+    ],
+    "bifurcation_detected": true,
+    "bifurcation_month": 3,
+    "final_classification": "fold",
+    "final_confidence": 1.0
+  },
+  "lecanemab_m0": {
+    "scenario": "H006 cascade with lecanemab at month 0",
+    "timeline": [
+      {
+        "month": 0,
+        "fold": 0.721,
+        "hopf": 0.167,
+        "transcritical": 0.113,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 1,
+        "fold": 0.721,
+        "hopf": 0.167,
+        "transcritical": 0.113,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 2,
+        "fold": 0.721,
+        "hopf": 0.167,
+        "transcritical": 0.113,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 3,
+        "fold": 0.844,
+        "hopf": 0.099,
+        "transcritical": 0.057,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 4,
+        "fold": 0.844,
+        "hopf": 0.099,
+        "transcritical": 0.057,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 5,
+        "fold": 0.844,
+        "hopf": 0.099,
+        "transcritical": 0.057,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 6,
+        "fold": 0.973,
+        "hopf": 0.018,
+        "transcritical": 0.009,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 7,
+        "fold": 0.973,
+        "hopf": 0.018,
+        "transcritical": 0.009,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 8,
+        "fold": 0.973,
+        "hopf": 0.018,
+        "transcritical": 0.009,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 9,
+        "fold": 0.991,
+        "hopf": 0.006,
+        "transcritical": 0.003,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 10,
+        "fold": 0.991,
+        "hopf": 0.006,
+        "transcritical": 0.003,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 11,
+        "fold": 0.991,
+        "hopf": 0.006,
+        "transcritical": 0.003,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 12,
+        "fold": 0.999,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 13,
+        "fold": 0.999,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 14,
+        "fold": 0.999,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 15,
+        "fold": 0.999,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 16,
+        "fold": 0.999,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 17,
+        "fold": 0.999,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 18,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 19,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 20,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 21,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 22,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 23,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 24,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 25,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 26,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 27,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 28,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 29,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 30,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 31,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 32,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 33,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 34,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 35,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 36,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 37,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 38,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 39,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 40,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 41,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 42,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 43,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 44,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 45,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 46,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 47,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 48,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 49,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 50,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 51,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 52,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 53,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 54,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 55,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 56,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 57,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 58,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 59,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 60,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      }
+    ],
+    "bifurcation_detected": true,
+    "bifurcation_month": 6,
+    "final_classification": "fold",
+    "final_confidence": 1.0
+  },
+  "lecanemab_m12": {
+    "scenario": "H006 cascade with lecanemab at month 12",
+    "timeline": [
+      {
+        "month": 0,
+        "fold": 0.752,
+        "hopf": 0.15,
+        "transcritical": 0.098,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 1,
+        "fold": 0.752,
+        "hopf": 0.15,
+        "transcritical": 0.098,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 2,
+        "fold": 0.752,
+        "hopf": 0.15,
+        "transcritical": 0.098,
+        "bifurcation_detected": false
+      },
+      {
+        "month": 3,
+        "fold": 0.882,
+        "hopf": 0.077,
+        "transcritical": 0.041,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 4,
+        "fold": 0.882,
+        "hopf": 0.077,
+        "transcritical": 0.041,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 5,
+        "fold": 0.882,
+        "hopf": 0.077,
+        "transcritical": 0.041,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 6,
+        "fold": 0.986,
+        "hopf": 0.01,
+        "transcritical": 0.004,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 7,
+        "fold": 0.986,
+        "hopf": 0.01,
+        "transcritical": 0.004,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 8,
+        "fold": 0.986,
+        "hopf": 0.01,
+        "transcritical": 0.004,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 9,
+        "fold": 0.996,
+        "hopf": 0.003,
+        "transcritical": 0.001,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 10,
+        "fold": 0.996,
+        "hopf": 0.003,
+        "transcritical": 0.001,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 11,
+        "fold": 0.996,
+        "hopf": 0.003,
+        "transcritical": 0.001,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 12,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 13,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 14,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 15,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 16,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 17,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 18,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 19,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 20,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 21,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 22,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 23,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 24,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 25,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 26,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 27,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 28,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 29,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 30,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 31,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 32,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 33,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 34,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 35,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 36,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 37,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 38,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 39,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 40,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 41,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 42,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 43,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 44,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 45,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 46,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 47,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 48,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 49,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 50,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 51,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 52,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 53,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 54,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 55,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 56,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 57,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 58,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 59,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      },
+      {
+        "month": 60,
+        "fold": 1.0,
+        "hopf": 0.0,
+        "transcritical": 0.0,
+        "bifurcation_detected": true
+      }
+    ],
+    "bifurcation_detected": true,
+    "bifurcation_month": 3,
+    "final_classification": "fold",
+    "final_confidence": 1.0
+  }
+}

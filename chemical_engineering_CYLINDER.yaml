@@ -1,0 +1,48 @@
+id: chemical_engineering
+name: Chemical Engineering
+role: domain
+description: 'Chemical processes as bifurcation phenomena. The DIME cycle in industrial
+  systems: detecting process instability (sensors), integrating kinetic models and
+  thermodynamic constraints, marking system state (temperature, pressure, composition),
+  executing control actions to maintain safe operating regions. Runaway exothermic
+  reactions, oscillating batch reactors, phase transitions, and crystallization exemplify
+  bifurcation types. Chemical engineering operationalizes bifurcation theory—managing
+  fold catastrophes, Hopf bifurcations, and scale-dependent dynamics from lab to pilot
+  to production. The intervention window between initial instability detection and
+  system failure defines therapeutic opportunity.'
+subdomain: process_control
+epistemic_tier_default: 1
+added: '2026-03-16'
+nodes:
+  # THERMODYNAMICS FOUNDATION (3 nodes)
+  - exothermic_reactions
+  - phase_equilibrium
+  - reaction_kinetics
+
+  # BIFURCATION PHENOMENA (3 nodes)
+  - runaway_exothermic_reactions
+  - oscillating_batch_reactors
+  - crystallization_nucleation
+
+  # BIFURCATION TYPES (3 nodes)
+  - fold_bifurcation_thermal
+  - hopf_bifurcation_oscillation
+  - saddle_node_transition
+
+  # PROCESS CONTROL / DIME (3 nodes)
+  - temperature_pressure_sensors
+  - kinetic_models_integration
+  - control_actions_safe_region
+
+  # SCALING (3 nodes)
+  - lab_to_pilot_scale
+  - pilot_to_production_scale
+  - scale_dependent_behavior_change
+
+  # INTERVENTION & OPTIMIZATION (3 nodes)
+  - intervention_window_detection
+  - runaway_prevention_strategies
+  - process_optimization
+
+node_count: 18
+status: complete

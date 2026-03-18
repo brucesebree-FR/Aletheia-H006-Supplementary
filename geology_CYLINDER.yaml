@@ -1,0 +1,42 @@
+id: geology
+name: Geology & Bifurcation Geophysics
+role: formal
+description: "Geological bifurcations demonstrating DIME at planetary scales: fault rupture (fold bifurcation in stress field), volcanic eruption (fold in magma pressure), extinction cascades (multi-bifurcation in ecosystems), climate tipping points (fold in climate state), paleomagnetic reversals (pitchfork bifurcation in geodynamo). Plate tectonics provides framework for understanding stress accumulation and precursor signals. Provides orthogonal evidence (independent from neuroscience/chemistry/physics) that bifurcation theory is universal."
+subdomain: "geophysics_geodynamics_paleontology"
+epistemic_tier_default: 1
+added: "2026-03-17"
+updated: "2026-03-17"
+nodes:
+  - plate_tectonics
+  - stress_accumulation_crustal
+  - fault_rupture_bifurcation
+  - magma_chamber_pressure_bifurcation
+  - extinction_cascade_bifurcation
+  - climate_tipping_points
+  - paleomagnetic_reversals
+node_count: 7
+description_extended: |
+  Geology Cylinder proves DIME universality at planetary scale.
+  
+  **Bifurcation Types Demonstrated:**
+  - Fold bifurcation: Fault rupture (stress → threshold → irreversible slip)
+  - Fold bifurcation: Volcanic eruption (pressure → threshold → irreversible eruption)
+  - Multi-cascade: Extinction events (independent stressors → coordinated collapse)
+  - Fold bifurcation: Climate tipping (temperature → threshold → irreversible state)
+  - Pitchfork bifurcation: Magnetic reversal (symmetry breaking; chaos → reversed state)
+  
+  **Key Thesis:**
+  All geological bifurcations exhibit identical structure to neurodegeneration:
+  1. Deterministic accumulation (stress, pressure, temperature, environmental stress)
+  2. Multi-cascade reinforcement (stress + friction, magma + pressure, extinction + trophic collapse)
+  3. Irreversible bifurcation point (threshold crossed → no return)
+  4. Intervention window (before bifurcation only)
+  5. Hysteresis (reversal requires sub-threshold conditions, practically impossible)
+  
+  **Orthogonality to H006:**
+  - Neuroscience: amyloid, tau, neuroinflammation (biological)
+  - Chemistry: exothermic reactions, phase transitions (molecular)
+  - Physics: quantum mechanics, deterministic substrate (fundamental)
+  - **Geology: earthquakes, volcanoes, extinction, climate (planetary)**
+  
+  Five independent domains all showing identical bifurcation structure = universal principle (not retrofit).

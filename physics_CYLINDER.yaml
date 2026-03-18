@@ -1,0 +1,51 @@
+id: physics
+name: Physics and Thermodynamics
+role: formal
+description: "Physical laws governing energy, entropy, thermodynamic equilibrium, phase transitions, statistical mechanics, bifurcations, and deterministic dynamics. Physics provides the deepest formal layer of the Sphere — the deterministic substrate that biological and computational systems instantiate. Includes classical thermodynamics, statistical mechanics (bridge from microscale to macroscale), and quantum foundations (de Broglie's pilot wave theory as deterministic alternative to standard QM)."
+subdomain: "thermodynamics_statistical_mechanics_foundations"
+epistemic_tier_default: 1
+added: "2026-03-13"
+updated: "2026-03-17"
+nodes:
+  - thermodynamics
+  - entropy_information
+  - phase_transitions
+  - dissipative_structures
+  - quantum_biology
+  - statistical_mechanics
+  - deterministic_dynamics
+  - hidden_variables_deterministic_substrate
+  - irreversibility_arrow_of_time
+  - critical_phenomena_bifurcations
+  - free_energy_landscapes
+  - symmetry_breaking
+  - boltzmann_distribution
+  - thermodynamic_limit
+node_count: 15
+description_extended: |
+  This cylinder contains the foundational physics necessary for understanding bifurcation phenomena across all scales.
+  
+  **Thermodynamics & Statistical Mechanics (9 nodes):**
+  - Thermodynamics, Entropy/Information, Phase Transitions, Dissipative Structures
+  - Statistical Mechanics, Boltzmann Distribution, Thermodynamic Limit
+  - Irreversibility/Arrow of Time, Free Energy Landscapes
+  
+  **Dynamics & Bifurcations (3 nodes):**
+  - Deterministic Dynamics (chaos, Lyapunov exponents)
+  - Critical Phenomena & Bifurcations (fold, Hopf, symmetry breaking)
+  - Symmetry Breaking (order from chaos)
+  
+  **Quantum Foundations (3 nodes):**
+  - Hidden Variables & Deterministic Substrate (de Broglie, pilot wave theory)
+  - Quantum Biology (quantum effects in biological systems)
+  - [Note: Quantum Mechanics cylinder will extend this further]
+  
+  **Internal Bridges:**
+  - Statistical Mechanics ← → Boltzmann Distribution ← → Thermodynamic Limit
+  - Thermodynamics → Entropy → Phase Transitions → Critical Phenomena → Bifurcations
+  - Free Energy Landscapes ← → Symmetry Breaking ← → Phase Transitions
+  - Irreversibility ← → Statistical Mechanics (coarse-graining, H-theorem)
+  - Deterministic Dynamics ← → Free Energy Landscapes (attractors, basins)
+  - Hidden Variables ← → Deterministic Dynamics (substrate determinism)
+  - Quantum Biology ← → Hidden Variables (quantum substrate)
+  - Dissipative Structures ← → Critical Phenomena (far-from-equilibrium order)

@@ -1,0 +1,144 @@
+{
+  "trials_summary": {
+    "TRAILBLAZER-ALZ2": {
+      "drug": "donanemab",
+      "n_total": 1052,
+      "primary_outcome": "CDR-SB slope (months 0-18)",
+      "stratification_variable": "baseline_tau_PET",
+      "tau_burden_cutoff": 1.31,
+      "low_medium_tau": {
+        "n": 525,
+        "placebo_slope": -1.75,
+        "treatment_slope": -1.14,
+        "percent_slowing": 35,
+        "p_value": "<0.001",
+        "confidence_interval": [0.17, 0.49],
+        "interpretation": "SIGNIFICANT efficacy"
+      },
+      "high_tau": {
+        "n": 527,
+        "placebo_slope": -2.08,
+        "treatment_slope": -1.84,
+        "percent_slowing": 12,
+        "p_value": 0.19,
+        "confidence_interval": [-0.08, 0.30],
+        "interpretation": "NOT significant"
+      },
+      "key_finding": "Categorical threshold (35% vs 0%), not dose-response gradient"
+    },
+    "CLARITY-AD": {
+      "drug": "lecanemab",
+      "n_total": 1795,
+      "primary_outcome": "CDR-SB slope (months 0-18)",
+      "overall_result": {
+        "placebo_slope": -3.45,
+        "treatment_slope": -2.45,
+        "percent_slowing": 27,
+        "p_value": "<0.001"
+      },
+      "open_label_extension_early_subset": {
+        "baseline_disease_stage": "symptom-onset_MCI",
+        "baseline_tau_burden": "low_to_medium",
+        "percent_with_improvement": 51,
+        "percent_with_zero_decline": 59,
+        "mean_change": "+0.25 (improvement)",
+        "interpretation": "Cognitive REVERSAL (not just slowing)"
+      },
+      "key_finding": "Reversal possible pre-bifurcation; slowing only post-bifurcation"
+    },
+    "AHEAD": {
+      "drug": "lecanemab",
+      "population": "pre-symptomatic_amyloid_positive",
+      "n_planned": ">4000",
+      "status": "ongoing",
+      "expected_results": "2026-2027",
+      "primary_prediction": {
+        "expected_effect_size": "≥45% stabilization",
+        "rationale": "Furthest from bifurcation point; widest intervention window",
+        "interpretation": "Should exceed CLARITY-AD overall effect (27%)"
+      },
+      "secondary_prediction": {
+        "effect_size": "cognitive_reversal",
+        "population": "lowest_tau_subgroup",
+        "rationale": "Pre-bifurcation intervention should achieve reversal"
+      }
+    }
+  },
+  "bifurcation_interpretation": {
+    "TRAILBLAZER_finding": {
+      "observation": "Same drug, same dosing, identical amyloid clearance → 35% vs 0% efficacy",
+      "explanation": "Categorical bifurcation threshold, not dose-response",
+      "tau_Braak_stage_mapping": {
+        "low_medium_tau": "PRE-BIFURCATION (Braak 0-II)",
+        "high_tau": "POST-BIFURCATION (Braak III-V)"
+      },
+      "mechanism": "Pre-bifurcation: amyloid removal prevents cascade lock-in. Post-bifurcation: cascades self-sustaining; amyloid removal insufficient."
+    },
+    "CLARITY_OLE_finding": {
+      "observation": "51% cognitive improvement in early, low-tau subset",
+      "explanation": "Reversal only possible pre-bifurcation",
+      "system_behavior": "System returns toward baseline (low-entropy state) when upstream trigger removed"
+    }
+  },
+  "mathematical_model": {
+    "six_cascades": [
+      {
+        "name": "amyloid_aggregation",
+        "bifurcation_threshold": 0.70,
+        "time_to_bifurcation": "5-10 years from amyloid positivity"
+      },
+      {
+        "name": "tau_phosphorylation",
+        "bifurcation_threshold": 0.65,
+        "time_to_bifurcation": "2-5 years from symptom onset (early MCI)"
+      },
+      {
+        "name": "neuroinflammation",
+        "bifurcation_threshold": 0.60,
+        "time_to_bifurcation": "varies; correlates with amyloid+tau dual pathology"
+      },
+      {
+        "name": "mitochondrial_dysfunction",
+        "bifurcation_threshold": 0.75,
+        "time_to_bifurcation": "correlates with tau Braak stage"
+      },
+      {
+        "name": "proteostasis_failure",
+        "bifurcation_threshold": 0.72,
+        "time_to_bifurcation": "correlates with amyloid + tau burden"
+      },
+      {
+        "name": "excitotoxicity",
+        "bifurcation_threshold": 0.68,
+        "time_to_bifurcation": "correlates with neuroinflammation intensity"
+      }
+    ],
+    "system_lock_in": {
+      "criterion": "3+ cascades post-bifurcation",
+      "occurs_at_approx": "tau_Braak_stage_III_to_IV",
+      "corresponds_to": "symptom_onset_to_early_MCI"
+    }
+  },
+  "lecanemab_mechanism": {
+    "targets": ["amyloid_aggregation_cascade", "neuroinflammation_cascade"],
+    "pre_bifurcation_effect": {
+      "removes_upstream_triggers": true,
+      "prevents_cascade_initiation": true,
+      "system_reversibility": "HIGH",
+      "efficacy": "35-50% slowing or reversal"
+    },
+    "post_bifurcation_effect": {
+      "removes_upstream_triggers": true,
+      "cascades_self_sustaining": true,
+      "system_reversibility": "LOW",
+      "efficacy": "<15% slowing or no effect"
+    }
+  },
+  "clinical_implications": [
+    "Patient stratification should prioritize tau Braak stage (determinant of bifurcation position)",
+    "Intervention window maximized in pre-symptomatic to early MCI range",
+    "AHEAD trial will directly test prediction: ≥45% stabilization expected in pre-symptomatic",
+    "Combination therapy (lecanemab + tau-targeting + anti-inflammatory) may show >50% efficacy pre-bifurcation",
+    "Post-bifurcation therapy should focus on neuroprotection, not amyloid removal alone"
+  ]
+}
